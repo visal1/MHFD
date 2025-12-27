@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="#DDDDDD"
+    android:padding="8dp"
+    android:elevation="4dp">
+
+
+    <Button
+        android:id="@+id/nav_btn_face"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Face"
+        android:textSize="12sp"
+        android:layout_marginEnd="4dp"/>
+
+
+    <Button
+        android:id="@+id/nav_btn_depth"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Depth"
+        android:textSize="12sp"/>
+
+</LinearLayout>
